@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+### Documentation
+
+- Add security policy
+
+### Commit Statistics
+
+- 1 commit(s) contributed to the release.
+- 0 day(s) passed between the first and last commit.
+- 1 commit(s) parsed as conventional.
+- 0 linked issue(s) detected in commits.
+- 20 day(s) passed between releases.
+
+## 1.4.2 - 2026-11-21
+
 ### Bug Fixes
 
 - Take care of people who prefer reduced motion
