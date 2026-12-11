@@ -4,15 +4,19 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+### Bug Fixes
+
+- Add text to SECURITY.md file, that was missing
+
 ### Documentation
 
 - Add security policy
 
 ### Commit Statistics
 
-- 1 commit(s) contributed to the release.
+- 2 commit(s) contributed to the release.
 - 0 day(s) passed between the first and last commit.
-- 1 commit(s) parsed as conventional.
+- 2 commit(s) parsed as conventional.
 - 0 linked issue(s) detected in commits.
 - 20 day(s) passed between releases.
 
